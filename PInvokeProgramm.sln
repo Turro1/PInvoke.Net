@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PInvokeProgramm", "PInvokeProgramm\PInvokeProgramm.csproj", "{D7850B7A-812B-4C3D-B395-5E2CC75AB73D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PInvokeWpf", "PInvokeWpf\PInvokeWpf.csproj", "{51B78FBE-07FA-41AF-8B8E-DB11170B85F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PInvoke.Net", "PInvoke.Net\PInvoke.Net.csproj", "{BCBBF3F5-DE7B-4B7A-AD8E-357060D16AE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7850B7A-812B-4C3D-B395-5E2CC75AB73D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7850B7A-812B-4C3D-B395-5E2CC75AB73D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7850B7A-812B-4C3D-B395-5E2CC75AB73D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7850B7A-812B-4C3D-B395-5E2CC75AB73D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51B78FBE-07FA-41AF-8B8E-DB11170B85F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51B78FBE-07FA-41AF-8B8E-DB11170B85F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51B78FBE-07FA-41AF-8B8E-DB11170B85F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51B78FBE-07FA-41AF-8B8E-DB11170B85F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCBBF3F5-DE7B-4B7A-AD8E-357060D16AE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCBBF3F5-DE7B-4B7A-AD8E-357060D16AE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCBBF3F5-DE7B-4B7A-AD8E-357060D16AE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCBBF3F5-DE7B-4B7A-AD8E-357060D16AE5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
